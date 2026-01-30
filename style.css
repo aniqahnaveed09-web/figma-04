@@ -1,0 +1,36 @@
+
+
+@font-face {
+    font-family: playfair;
+    src: url(Playfair/Playfair-Italic-VariableFont_opsz\,wdth\,wght.ttf);
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: playfair;
+}
+
+
+.custom{
+    color: rgba(82, 39, 43);
+}
+
+.background{
+    background-image: url(Candy\ stripe\ pink.webp);
+   margin-top: 5px;
+}
+
+
+.card{
+    background-color: rgba(254, 218, 203);
+}
+
+.footer{
+    background-color:rgba(34, 30, 66);
+    color: white;
+}
+
+
